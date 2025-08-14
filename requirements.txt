@@ -1,0 +1,14 @@
+mineru[core]
+huggingface_hub
+sentence-transformers
+chromadb
+pdf2image
+PyMuPDF
+requests
+fastapi
+uvicorn
+python-multipart
+pydantic
+python-dotenv
+Pillow
+matplotlib
